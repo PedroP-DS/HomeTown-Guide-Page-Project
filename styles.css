@@ -1,0 +1,84 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+  margin: auto 0;
+  text-align: center;
+}
+
+img {
+  width: 100px;
+}
+
+.hero {
+  background-image: url(images/torshov.jpg);
+  background-size: cover;
+  height: 500px;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-title {
+  color: white;
+  background-color: #1d3557;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+.hero-subtitle {
+  color: white;
+  background-color: #457b9d;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+.activities-title {
+  font-weight: bold;
+  font-size: 30px;
+  margin-top: 50px;
+  margin-bottom: -10px;
+}
+.activities {
+  background-color: #f1faee;
+  color: #1d3557;
+  display: flex;
+  flex-direction: column;
+}
+
+.activitiesInner {
+  height: 350px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.activity {
+  border-radius: 50px;
+  width: 100px;
+  height: 100px;
+}
+
+.guide {
+  margin: 50px auto;
+  padding: 20px 10px;
+  display: flex;
+  text-align: center;
+  width: 350px;
+  height: 250px;
+  justify-content: center;
+  align-items: center;
+  background-color: #a8dadc;
+  border-bottom: 8px solid #1d3557;
+  border-radius: 10px;
+}
